@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T18:00:02",
-  "data_through": "2026-11-27",
+  "generated_at": "2026-11-28T18:00:02",
+  "data_through": "2026-11-28",
   "first_day": "2025-08-10",
-  "clean_days": 400,
+  "clean_days": 401,
   "figures": {
     "on_time_pct": {
       "value": 92.7,
       "unit": "pct"
     },
     "recovery_trips": {
-      "value": 1014,
+      "value": 1015,
       "unit": "count"
     },
     "recovery_median_change_5": {
@@ -118,7 +118,7 @@
       "unit": "pct"
     },
     "sat_late_pct": {
-      "value": 10.7,
+      "value": 10.6,
       "unit": "pct"
     },
     "weekday_late_pct": {
@@ -130,7 +130,7 @@
       "unit": "pct"
     },
     "sat_bad_day_pct": {
-      "value": 20.0,
+      "value": 19.6,
       "unit": "pct"
     },
     "weekday_bad_day_pct": {
@@ -138,7 +138,7 @@
       "unit": "pct"
     },
     "saturdays": {
-      "value": 55,
+      "value": 56,
       "unit": "count"
     }
   },
@@ -682,110 +682,110 @@
         {
           "dow": 5,
           "hour": 18,
-          "n": 6274,
-          "late_pct": 10.5
+          "n": 6333,
+          "late_pct": 10.4
         },
         {
           "dow": 5,
           "hour": 19,
-          "n": 5089,
-          "late_pct": 7.5
+          "n": 5136,
+          "late_pct": 7.4
         },
         {
           "dow": 5,
           "hour": 20,
-          "n": 3561,
-          "late_pct": 8.2
+          "n": 3618,
+          "late_pct": 8.1
         },
         {
           "dow": 5,
           "hour": 21,
-          "n": 3626,
-          "late_pct": 7.6
+          "n": 3680,
+          "late_pct": 7.4
         },
         {
           "dow": 5,
           "hour": 22,
-          "n": 3504,
-          "late_pct": 8.3
+          "n": 3557,
+          "late_pct": 8.2
         },
         {
           "dow": 5,
           "hour": 23,
-          "n": 2818,
-          "late_pct": 7.5
+          "n": 2866,
+          "late_pct": 7.4
         },
         {
           "dow": 6,
           "hour": 6,
-          "n": 30,
+          "n": 31,
           "late_pct": 0.0
         },
         {
           "dow": 6,
           "hour": 7,
-          "n": 1176,
+          "n": 1196,
           "late_pct": 2.6
         },
         {
           "dow": 6,
           "hour": 8,
-          "n": 2997,
-          "late_pct": 4.7
+          "n": 3036,
+          "late_pct": 4.6
         },
         {
           "dow": 6,
           "hour": 9,
-          "n": 3589,
-          "late_pct": 5.7
+          "n": 3650,
+          "late_pct": 5.6
         },
         {
           "dow": 6,
           "hour": 10,
-          "n": 3503,
-          "late_pct": 8.8
+          "n": 3553,
+          "late_pct": 8.7
         },
         {
           "dow": 6,
           "hour": 11,
-          "n": 3629,
-          "late_pct": 11.0
+          "n": 3689,
+          "late_pct": 10.8
         },
         {
           "dow": 6,
           "hour": 12,
-          "n": 3582,
-          "late_pct": 11.1
-        },
-        {
-          "dow": 6,
-          "hour": 13,
-          "n": 3492,
-          "late_pct": 13.1
-        },
-        {
-          "dow": 6,
-          "hour": 14,
-          "n": 3582,
-          "late_pct": 9.4
-        },
-        {
-          "dow": 6,
-          "hour": 15,
-          "n": 3506,
-          "late_pct": 17.1
-        },
-        {
-          "dow": 6,
-          "hour": 16,
-          "n": 3610,
+          "n": 3639,
           "late_pct": 11.0
         },
         {
           "dow": 6,
+          "hour": 13,
+          "n": 3551,
+          "late_pct": 12.9
+        },
+        {
+          "dow": 6,
+          "hour": 14,
+          "n": 3640,
+          "late_pct": 9.3
+        },
+        {
+          "dow": 6,
+          "hour": 15,
+          "n": 3556,
+          "late_pct": 17.0
+        },
+        {
+          "dow": 6,
+          "hour": 16,
+          "n": 3681,
+          "late_pct": 10.8
+        },
+        {
+          "dow": 6,
           "hour": 17,
-          "n": 3525,
-          "late_pct": 14.3
+          "n": 3575,
+          "late_pct": 14.1
         },
         {
           "dow": 6,
@@ -948,7 +948,7 @@
         },
         {
           "k": 2,
-          "n": 757,
+          "n": 758,
           "p10": -1.2,
           "p25": -0.9,
           "median": 0.0,
@@ -958,7 +958,7 @@
         },
         {
           "k": 3,
-          "n": 687,
+          "n": 688,
           "p10": -1.2,
           "p25": -0.2,
           "median": 0.8,
@@ -968,11 +968,11 @@
         },
         {
           "k": 4,
-          "n": 626,
+          "n": 627,
           "p10": -1.9,
           "p25": -0.9,
-          "median": 0.2,
-          "p75": 2.1,
+          "median": 0.1,
+          "p75": 2.0,
           "p90": 8.0,
           "back_on_time_pct": 0.0
         },
@@ -1156,13 +1156,13 @@
         {
           "service": "Local",
           "direction": "NB",
-          "n": 156487,
+          "n": 156637,
           "late_pct": 6.8
         },
         {
           "service": "Local",
           "direction": "SB",
-          "n": 168059,
+          "n": 168223,
           "late_pct": 6.1
         },
         {
@@ -1206,13 +1206,13 @@
         {
           "leader": "\u2264 0",
           "headway": "21\u201330",
-          "n": 91450,
+          "n": 91543,
           "late_pct": 3.6
         },
         {
           "leader": "\u2264 0",
           "headway": "31\u201340",
-          "n": 9996,
+          "n": 9999,
           "late_pct": 3.1
         },
         {
@@ -1230,14 +1230,14 @@
         {
           "leader": "0\u20134",
           "headway": "21\u201330",
-          "n": 99391,
+          "n": 99481,
           "late_pct": 6.6
         },
         {
           "leader": "0\u20134",
           "headway": "31\u201340",
-          "n": 7670,
-          "late_pct": 6.2
+          "n": 7676,
+          "late_pct": 6.1
         },
         {
           "leader": "4\u201310",
@@ -3844,8 +3844,14 @@
         {
           "date": "2026-11-27",
           "type": "weekday",
-          "n": 667,
-          "late_pct": 6.0
+          "n": 985,
+          "late_pct": 4.5
+        },
+        {
+          "date": "2026-11-28",
+          "type": "Saturday",
+          "n": 576,
+          "late_pct": 0.9
         }
       ]
     }

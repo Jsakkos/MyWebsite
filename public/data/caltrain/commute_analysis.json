@@ -1,14 +1,14 @@
 {
   "Weekend": {
-    "total_trips": 121172,
+    "total_trips": 121748,
     "on_time_pct": 90.7,
-    "minor_pct": 7.5,
+    "minor_pct": 7.4,
     "major_pct": 1.8,
-    "avg_delay_min": 10.11,
+    "avg_delay_min": 10.06,
     "median_delay_min": 0.8
   },
   "Other": {
-    "total_trips": 216293,
+    "total_trips": 216517,
     "on_time_pct": 94.2,
     "minor_pct": 4.9,
     "major_pct": 0.9,
@@ -24,7 +24,7 @@
     "median_delay_min": 0.77
   },
   "Evening": {
-    "total_trips": 119263,
+    "total_trips": 119357,
     "on_time_pct": 90.8,
     "minor_pct": 7.6,
     "major_pct": 1.6,
