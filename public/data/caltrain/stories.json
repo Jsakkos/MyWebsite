@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T18:00:02",
-  "data_through": "2026-11-28",
+  "generated_at": "2026-11-29T18:00:02",
+  "data_through": "2026-11-29",
   "first_day": "2025-08-10",
-  "clean_days": 401,
+  "clean_days": 402,
   "figures": {
     "on_time_pct": {
       "value": 92.7,
@@ -118,7 +118,7 @@
       "unit": "pct"
     },
     "sat_late_pct": {
-      "value": 10.6,
+      "value": 10.5,
       "unit": "pct"
     },
     "weekday_late_pct": {
@@ -784,121 +784,121 @@
         {
           "dow": 6,
           "hour": 17,
-          "n": 3575,
+          "n": 3578,
           "late_pct": 14.1
         },
         {
           "dow": 6,
           "hour": 18,
-          "n": 3440,
-          "late_pct": 12.0
+          "n": 3501,
+          "late_pct": 11.8
         },
         {
           "dow": 6,
           "hour": 19,
-          "n": 3606,
-          "late_pct": 10.1
+          "n": 3673,
+          "late_pct": 10.0
         },
         {
           "dow": 6,
           "hour": 20,
-          "n": 3621,
-          "late_pct": 11.3
+          "n": 3669,
+          "late_pct": 11.2
         },
         {
           "dow": 6,
           "hour": 21,
-          "n": 3652,
-          "late_pct": 12.3
+          "n": 3711,
+          "late_pct": 12.1
         },
         {
           "dow": 6,
           "hour": 22,
-          "n": 3595,
-          "late_pct": 12.7
+          "n": 3647,
+          "late_pct": 12.5
         },
         {
           "dow": 6,
           "hour": 23,
-          "n": 2811,
-          "late_pct": 6.9
+          "n": 2860,
+          "late_pct": 6.8
         },
         {
           "dow": 7,
           "hour": 6,
-          "n": 33,
-          "late_pct": 3.0
+          "n": 34,
+          "late_pct": 2.9
         },
         {
           "dow": 7,
           "hour": 7,
-          "n": 1198,
+          "n": 1214,
           "late_pct": 2.5
         },
         {
           "dow": 7,
           "hour": 8,
-          "n": 3356,
-          "late_pct": 7.0
+          "n": 3399,
+          "late_pct": 6.9
         },
         {
           "dow": 7,
           "hour": 9,
-          "n": 3947,
-          "late_pct": 8.7
+          "n": 3992,
+          "late_pct": 8.6
         },
         {
           "dow": 7,
           "hour": 10,
-          "n": 4041,
+          "n": 4088,
           "late_pct": 7.8
         },
         {
           "dow": 7,
           "hour": 11,
-          "n": 3953,
-          "late_pct": 12.3
+          "n": 4013,
+          "late_pct": 12.2
         },
         {
           "dow": 7,
           "hour": 12,
-          "n": 3904,
-          "late_pct": 9.5
-        },
-        {
-          "dow": 7,
-          "hour": 13,
-          "n": 3987,
-          "late_pct": 12.0
-        },
-        {
-          "dow": 7,
-          "hour": 14,
-          "n": 4106,
+          "n": 3974,
           "late_pct": 9.3
         },
         {
           "dow": 7,
+          "hour": 13,
+          "n": 4036,
+          "late_pct": 11.8
+        },
+        {
+          "dow": 7,
+          "hour": 14,
+          "n": 4167,
+          "late_pct": 9.2
+        },
+        {
+          "dow": 7,
           "hour": 15,
-          "n": 4024,
+          "n": 4084,
           "late_pct": 11.0
         },
         {
           "dow": 7,
           "hour": 16,
-          "n": 4031,
-          "late_pct": 9.4
+          "n": 4103,
+          "late_pct": 9.2
         },
         {
           "dow": 7,
           "hour": 17,
-          "n": 4081,
-          "late_pct": 5.8
+          "n": 4134,
+          "late_pct": 5.7
         },
         {
           "dow": 7,
           "hour": 18,
-          "n": 4124,
+          "n": 4125,
           "late_pct": 5.1
         },
         {
@@ -3850,8 +3850,14 @@
         {
           "date": "2026-11-28",
           "type": "Saturday",
-          "n": 576,
-          "late_pct": 0.9
+          "n": 915,
+          "late_pct": 0.8
+        },
+        {
+          "date": "2026-11-29",
+          "type": "Sunday",
+          "n": 578,
+          "late_pct": 1.6
         }
       ]
     }

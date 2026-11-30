@@ -1,10 +1,10 @@
 {
   "Weekend": {
-    "total_trips": 121748,
-    "on_time_pct": 90.7,
+    "total_trips": 122665,
+    "on_time_pct": 90.8,
     "minor_pct": 7.4,
     "major_pct": 1.8,
-    "avg_delay_min": 10.06,
+    "avg_delay_min": 9.99,
     "median_delay_min": 0.8
   },
   "Other": {
