@@ -1,28 +1,28 @@
 {
-  "on_time_percentage": 93.39,
+  "on_time_percentage": 93.4,
   "minor_delay_percentage": 5.49,
   "major_delay_percentage": 1.11,
-  "total_arrivals": 779260,
+  "total_arrivals": 781159,
   "avg_delay_minutes": 1.38,
   "median_delay_minutes": 0.0,
-  "last_updated": "2026-11-29T18:00:02.474270",
+  "last_updated": "2026-11-30T18:00:02.664002",
   "date_range": {
     "start": "2025-08-10",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "days_tracked": 456,
-  "rolling_7d_on_time": 95.12,
-  "rolling_30d_on_time": 93.94,
+  "days_tracked": 457,
+  "rolling_7d_on_time": 95.3,
+  "rolling_30d_on_time": 93.82,
   "clean": {
-    "on_time_percentage": 92.7,
-    "minor_delay_percentage": 6.09,
+    "on_time_percentage": 92.71,
+    "minor_delay_percentage": 6.08,
     "major_delay_percentage": 1.21,
-    "total_arrivals": 541456,
-    "avg_delay_minutes": 3.3,
+    "total_arrivals": 542712,
+    "avg_delay_minutes": 3.29,
     "median_delay_minutes": 0.8,
-    "days_tracked": 402,
+    "days_tracked": 403,
     "bad_feed_days": 54,
-    "rolling_7d_on_time": 95.09,
-    "rolling_30d_on_time": 93.7
+    "rolling_7d_on_time": 95.29,
+    "rolling_30d_on_time": 93.54
   }
 }
