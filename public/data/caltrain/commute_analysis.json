@@ -8,15 +8,15 @@
     "median_delay_min": 0.8
   },
   "Other": {
-    "total_trips": 217509,
+    "total_trips": 218091,
     "on_time_pct": 94.2,
     "minor_pct": 4.9,
     "major_pct": 0.9,
     "avg_delay_min": 1.14,
-    "median_delay_min": 0.23
+    "median_delay_min": 0.22
   },
   "Morning": {
-    "total_trips": 83421,
+    "total_trips": 83682,
     "on_time_pct": 94.4,
     "minor_pct": 5.0,
     "major_pct": 0.6,
@@ -24,7 +24,7 @@
     "median_delay_min": 0.77
   },
   "Evening": {
-    "total_trips": 119958,
+    "total_trips": 120331,
     "on_time_pct": 90.8,
     "minor_pct": 7.6,
     "major_pct": 1.6,
