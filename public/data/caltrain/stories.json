@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T18:00:02",
-  "data_through": "2026-12-02",
+  "generated_at": "2026-12-03T18:00:02",
+  "data_through": "2026-12-03",
   "first_day": "2025-08-10",
-  "clean_days": 405,
+  "clean_days": 406,
   "figures": {
     "on_time_pct": {
       "value": 92.7,
@@ -38,7 +38,7 @@
       "unit": "time"
     },
     "worst_train_late_pct": {
-      "value": 47.3,
+      "value": 47.5,
       "unit": "pct"
     },
     "worst_train_last_stop": {
@@ -134,7 +134,7 @@
       "unit": "pct"
     },
     "weekday_bad_day_pct": {
-      "value": 7.3,
+      "value": 7.2,
       "unit": "pct"
     },
     "saturdays": {
@@ -448,127 +448,127 @@
         {
           "dow": 3,
           "hour": 17,
-          "n": 6031,
+          "n": 6033,
           "late_pct": 10.3
         },
         {
           "dow": 3,
           "hour": 18,
-          "n": 6248,
+          "n": 6347,
           "late_pct": 10.9
         },
         {
           "dow": 3,
           "hour": 19,
-          "n": 5095,
-          "late_pct": 7.3
+          "n": 5177,
+          "late_pct": 7.4
         },
         {
           "dow": 3,
           "hour": 20,
-          "n": 3563,
+          "n": 3598,
           "late_pct": 8.4
         },
         {
           "dow": 3,
           "hour": 21,
-          "n": 3595,
-          "late_pct": 7.5
+          "n": 3643,
+          "late_pct": 7.4
         },
         {
           "dow": 3,
           "hour": 22,
-          "n": 3484,
-          "late_pct": 4.7
+          "n": 3525,
+          "late_pct": 4.6
         },
         {
           "dow": 3,
           "hour": 23,
-          "n": 2790,
+          "n": 2829,
           "late_pct": 5.2
         },
         {
           "dow": 4,
           "hour": 5,
-          "n": 2391,
-          "late_pct": 4.0
+          "n": 2428,
+          "late_pct": 3.9
         },
         {
           "dow": 4,
           "hour": 6,
-          "n": 3979,
-          "late_pct": 3.7
+          "n": 4049,
+          "late_pct": 3.6
         },
         {
           "dow": 4,
           "hour": 7,
-          "n": 5912,
+          "n": 6003,
           "late_pct": 4.9
         },
         {
           "dow": 4,
           "hour": 8,
-          "n": 5788,
+          "n": 5867,
           "late_pct": 8.1
         },
         {
           "dow": 4,
           "hour": 9,
-          "n": 4880,
-          "late_pct": 5.8
+          "n": 4951,
+          "late_pct": 5.9
         },
         {
           "dow": 4,
           "hour": 10,
-          "n": 3523,
+          "n": 3569,
           "late_pct": 4.9
         },
         {
           "dow": 4,
           "hour": 11,
-          "n": 3525,
-          "late_pct": 5.9
+          "n": 3570,
+          "late_pct": 5.8
         },
         {
           "dow": 4,
           "hour": 12,
-          "n": 3563,
+          "n": 3616,
           "late_pct": 4.4
         },
         {
           "dow": 4,
           "hour": 13,
-          "n": 3523,
-          "late_pct": 4.5
+          "n": 3562,
+          "late_pct": 4.6
         },
         {
           "dow": 4,
           "hour": 14,
-          "n": 3463,
+          "n": 3514,
           "late_pct": 7.2
         },
         {
           "dow": 4,
           "hour": 15,
-          "n": 4390,
-          "late_pct": 8.2
+          "n": 4458,
+          "late_pct": 8.1
         },
         {
           "dow": 4,
           "hour": 16,
-          "n": 5859,
-          "late_pct": 8.8
+          "n": 5966,
+          "late_pct": 8.6
         },
         {
           "dow": 4,
           "hour": 17,
-          "n": 5866,
-          "late_pct": 10.2
+          "n": 5952,
+          "late_pct": 10.1
         },
         {
           "dow": 4,
           "hour": 18,
-          "n": 6153,
+          "n": 6154,
           "late_pct": 11.6
         },
         {
@@ -1047,10 +1047,10 @@
           "direction": "NB",
           "departs": "17:22",
           "last_stop": "22nd Street",
-          "runs": 275,
-          "late_pct": 47.3,
-          "ci_low": 41.5,
-          "ci_high": 53.2
+          "runs": 276,
+          "late_pct": 47.5,
+          "ci_low": 41.6,
+          "ci_high": 53.3
         },
         {
           "train": "511",
@@ -1058,10 +1058,10 @@
           "direction": "NB",
           "departs": "08:22",
           "last_stop": "22nd Street",
-          "runs": 278,
-          "late_pct": 36.0,
-          "ci_low": 30.6,
-          "ci_high": 41.8
+          "runs": 279,
+          "late_pct": 35.8,
+          "ci_low": 30.4,
+          "ci_high": 41.6
         },
         {
           "train": "149",
@@ -1069,10 +1069,10 @@
           "direction": "NB",
           "departs": "16:52",
           "last_stop": "22nd Street",
-          "runs": 283,
-          "late_pct": 33.6,
-          "ci_low": 28.3,
-          "ci_high": 39.3
+          "runs": 284,
+          "late_pct": 33.8,
+          "ci_low": 28.5,
+          "ci_high": 39.5
         },
         {
           "train": "409",
@@ -1080,10 +1080,10 @@
           "direction": "NB",
           "departs": "07:43",
           "last_stop": "22nd Street",
-          "runs": 274,
-          "late_pct": 33.6,
-          "ci_low": 28.2,
-          "ci_high": 39.4
+          "runs": 275,
+          "late_pct": 33.5,
+          "ci_low": 28.1,
+          "ci_high": 39.2
         },
         {
           "train": "507",
@@ -1091,10 +1091,10 @@
           "direction": "NB",
           "departs": "07:22",
           "last_stop": "22nd Street",
-          "runs": 269,
-          "late_pct": 33.5,
-          "ci_low": 28.1,
-          "ci_high": 39.3
+          "runs": 270,
+          "late_pct": 33.3,
+          "ci_low": 28.0,
+          "ci_high": 39.2
         },
         {
           "train": "151",
@@ -1102,10 +1102,10 @@
           "direction": "NB",
           "departs": "17:28",
           "last_stop": "22nd Street",
-          "runs": 281,
-          "late_pct": 32.0,
-          "ci_low": 26.8,
-          "ci_high": 37.7
+          "runs": 282,
+          "late_pct": 31.9,
+          "ci_low": 26.7,
+          "ci_high": 37.6
         },
         {
           "train": "527",
@@ -1113,10 +1113,10 @@
           "direction": "NB",
           "departs": "18:22",
           "last_stop": "22nd Street",
-          "runs": 276,
-          "late_pct": 30.8,
-          "ci_low": 25.6,
-          "ci_high": 36.5
+          "runs": 277,
+          "late_pct": 30.7,
+          "ci_low": 25.5,
+          "ci_high": 36.4
         },
         {
           "train": "425",
@@ -1124,10 +1124,10 @@
           "direction": "NB",
           "departs": "17:43",
           "last_stop": "22nd Street",
-          "runs": 274,
-          "late_pct": 23.7,
-          "ci_low": 19.1,
-          "ci_high": 29.1
+          "runs": 275,
+          "late_pct": 23.6,
+          "ci_low": 19.0,
+          "ci_high": 29.0
         },
         {
           "train": "153",
@@ -1135,10 +1135,10 @@
           "direction": "NB",
           "departs": "17:52",
           "last_stop": "22nd Street",
-          "runs": 282,
-          "late_pct": 23.4,
+          "runs": 283,
+          "late_pct": 23.3,
           "ci_low": 18.8,
-          "ci_high": 28.7
+          "ci_high": 28.6
         },
         {
           "train": "421",
@@ -1146,47 +1146,47 @@
           "direction": "NB",
           "departs": "16:43",
           "last_stop": "22nd Street",
-          "runs": 277,
+          "runs": 278,
           "late_pct": 22.7,
-          "ci_low": 18.2,
-          "ci_high": 28.0
+          "ci_low": 18.1,
+          "ci_high": 27.9
         }
       ],
       "groups": [
         {
           "service": "Local",
           "direction": "NB",
-          "n": 157788,
+          "n": 158196,
           "late_pct": 6.8
         },
         {
           "service": "Local",
           "direction": "SB",
-          "n": 169502,
+          "n": 169950,
           "late_pct": 6.1
         },
         {
           "service": "Limited",
           "direction": "NB",
-          "n": 28249,
-          "late_pct": 9.0
+          "n": 28352,
+          "late_pct": 8.9
         },
         {
           "service": "Limited",
           "direction": "SB",
-          "n": 24872,
+          "n": 24958,
           "late_pct": 4.5
         },
         {
           "service": "Express",
           "direction": "NB",
-          "n": 15815,
+          "n": 15871,
           "late_pct": 12.9
         },
         {
           "service": "Express",
           "direction": "SB",
-          "n": 15901,
+          "n": 15958,
           "late_pct": 4.8
         }
       ],
@@ -1194,74 +1194,74 @@
         {
           "leader": "\u2264 0",
           "headway": "\u2264 10",
-          "n": 6008,
+          "n": 6023,
           "late_pct": 4.3
         },
         {
           "leader": "\u2264 0",
           "headway": "11\u201320",
-          "n": 35901,
+          "n": 35975,
           "late_pct": 3.9
         },
         {
           "leader": "\u2264 0",
           "headway": "21\u201330",
-          "n": 92056,
+          "n": 92211,
           "late_pct": 3.6
         },
         {
           "leader": "\u2264 0",
           "headway": "31\u201340",
-          "n": 10067,
+          "n": 10094,
           "late_pct": 3.1
         },
         {
           "leader": "0\u20134",
           "headway": "\u2264 10",
-          "n": 12865,
+          "n": 12900,
           "late_pct": 5.6
         },
         {
           "leader": "0\u20134",
           "headway": "11\u201320",
-          "n": 50851,
+          "n": 51018,
           "late_pct": 5.7
         },
         {
           "leader": "0\u20134",
           "headway": "21\u201330",
-          "n": 100193,
+          "n": 100444,
           "late_pct": 6.6
         },
         {
           "leader": "0\u20134",
           "headway": "31\u201340",
-          "n": 7762,
+          "n": 7802,
           "late_pct": 6.1
         },
         {
           "leader": "4\u201310",
           "headway": "\u2264 10",
-          "n": 1109,
-          "late_pct": 42.7
+          "n": 1110,
+          "late_pct": 42.6
         },
         {
           "leader": "4\u201310",
           "headway": "11\u201320",
-          "n": 4806,
-          "late_pct": 18.6
+          "n": 4829,
+          "late_pct": 18.5
         },
         {
           "leader": "4\u201310",
           "headway": "21\u201330",
-          "n": 10136,
+          "n": 10161,
           "late_pct": 17.8
         },
         {
           "leader": "4\u201310",
           "headway": "31\u201340",
-          "n": 827,
-          "late_pct": 21.2
+          "n": 828,
+          "late_pct": 21.1
         },
         {
           "leader": "10\u201320",
@@ -1278,7 +1278,7 @@
         {
           "leader": "10\u201320",
           "headway": "21\u201330",
-          "n": 2298,
+          "n": 2299,
           "late_pct": 33.9
         },
         {
@@ -3874,8 +3874,14 @@
         {
           "date": "2026-12-02",
           "type": "weekday",
-          "n": 860,
-          "late_pct": 3.8
+          "n": 1206,
+          "late_pct": 4.9
+        },
+        {
+          "date": "2026-12-03",
+          "type": "weekday",
+          "n": 846,
+          "late_pct": 5.0
         }
       ]
     }
