@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T18:00:02",
+  "generated_at": "2026-12-04T18:00:02",
   "data_through": "2026-12-03",
   "first_day": "2025-08-10",
   "clean_days": 406,
@@ -568,38 +568,38 @@
         {
           "dow": 4,
           "hour": 18,
-          "n": 6154,
-          "late_pct": 11.6
+          "n": 6239,
+          "late_pct": 11.5
         },
         {
           "dow": 4,
           "hour": 19,
-          "n": 5081,
-          "late_pct": 9.5
+          "n": 5158,
+          "late_pct": 9.4
         },
         {
           "dow": 4,
           "hour": 20,
-          "n": 3628,
+          "n": 3661,
           "late_pct": 10.0
         },
         {
           "dow": 4,
           "hour": 21,
-          "n": 3578,
+          "n": 3632,
           "late_pct": 7.6
         },
         {
           "dow": 4,
           "hour": 22,
-          "n": 3578,
-          "late_pct": 7.0
+          "n": 3632,
+          "late_pct": 6.9
         },
         {
           "dow": 4,
           "hour": 23,
-          "n": 2954,
-          "late_pct": 5.3
+          "n": 2996,
+          "late_pct": 5.2
         },
         {
           "dow": 5,
@@ -1113,10 +1113,10 @@
           "direction": "NB",
           "departs": "18:22",
           "last_stop": "22nd Street",
-          "runs": 277,
-          "late_pct": 30.7,
+          "runs": 278,
+          "late_pct": 30.6,
           "ci_low": 25.5,
-          "ci_high": 36.4
+          "ci_high": 36.2
         },
         {
           "train": "425",
@@ -1156,37 +1156,37 @@
         {
           "service": "Local",
           "direction": "NB",
-          "n": 158196,
+          "n": 158311,
           "late_pct": 6.8
         },
         {
           "service": "Local",
           "direction": "SB",
-          "n": 169950,
+          "n": 170104,
           "late_pct": 6.1
         },
         {
           "service": "Limited",
           "direction": "NB",
-          "n": 28352,
+          "n": 28376,
           "late_pct": 8.9
         },
         {
           "service": "Limited",
           "direction": "SB",
-          "n": 24958,
+          "n": 24983,
           "late_pct": 4.5
         },
         {
           "service": "Express",
           "direction": "NB",
-          "n": 15871,
+          "n": 15881,
           "late_pct": 12.9
         },
         {
           "service": "Express",
           "direction": "SB",
-          "n": 15958,
+          "n": 15968,
           "late_pct": 4.8
         }
       ],
@@ -1194,67 +1194,67 @@
         {
           "leader": "\u2264 0",
           "headway": "\u2264 10",
-          "n": 6023,
+          "n": 6025,
           "late_pct": 4.3
         },
         {
           "leader": "\u2264 0",
           "headway": "11\u201320",
-          "n": 35975,
+          "n": 35988,
           "late_pct": 3.9
         },
         {
           "leader": "\u2264 0",
           "headway": "21\u201330",
-          "n": 92211,
+          "n": 92281,
           "late_pct": 3.6
         },
         {
           "leader": "\u2264 0",
           "headway": "31\u201340",
-          "n": 10094,
+          "n": 10096,
           "late_pct": 3.1
         },
         {
           "leader": "0\u20134",
           "headway": "\u2264 10",
-          "n": 12900,
+          "n": 12907,
           "late_pct": 5.6
         },
         {
           "leader": "0\u20134",
           "headway": "11\u201320",
-          "n": 51018,
+          "n": 51061,
           "late_pct": 5.7
         },
         {
           "leader": "0\u20134",
           "headway": "21\u201330",
-          "n": 100444,
+          "n": 100519,
           "late_pct": 6.6
         },
         {
           "leader": "0\u20134",
           "headway": "31\u201340",
-          "n": 7802,
+          "n": 7814,
           "late_pct": 6.1
         },
         {
           "leader": "4\u201310",
           "headway": "\u2264 10",
-          "n": 1110,
+          "n": 1111,
           "late_pct": 42.6
         },
         {
           "leader": "4\u201310",
           "headway": "11\u201320",
-          "n": 4829,
+          "n": 4830,
           "late_pct": 18.5
         },
         {
           "leader": "4\u201310",
           "headway": "21\u201330",
-          "n": 10161,
+          "n": 10166,
           "late_pct": 17.8
         },
         {
@@ -3880,8 +3880,8 @@
         {
           "date": "2026-12-03",
           "type": "weekday",
-          "n": 846,
-          "late_pct": 5.0
+          "n": 1191,
+          "late_pct": 4.4
         }
       ]
     }
