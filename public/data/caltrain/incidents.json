@@ -255,12 +255,12 @@
     "id": "2026-12-17-system",
     "date": "2026-12-17",
     "tier": 2,
-    "summary": "System Disruption \u2014 11 trains delayed",
-    "trains_affected": 11,
+    "summary": "System Disruption \u2014 12 trains delayed",
+    "trains_affected": 12,
     "max_delay_min": 31.4,
-    "avg_delay_min": 21.8,
-    "on_time_pct": 78.8,
-    "severity_score": 240,
+    "avg_delay_min": 21.0,
+    "on_time_pct": 81.4,
+    "severity_score": 252,
     "held_near": null
   },
   {
