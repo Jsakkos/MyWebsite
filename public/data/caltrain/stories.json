@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T18:00:02",
-  "data_through": "2026-12-26",
+  "generated_at": "2026-12-27T18:00:02",
+  "data_through": "2026-12-27",
   "first_day": "2025-08-10",
-  "clean_days": 418,
+  "clean_days": 419,
   "figures": {
     "on_time_pct": {
       "value": 92.7,
@@ -118,7 +118,7 @@
       "unit": "pct"
     },
     "sat_late_pct": {
-      "value": 10.4,
+      "value": 10.3,
       "unit": "pct"
     },
     "weekday_late_pct": {
@@ -784,121 +784,121 @@
         {
           "dow": 6,
           "hour": 17,
-          "n": 3726,
+          "n": 3728,
           "late_pct": 13.7
         },
         {
           "dow": 6,
           "hour": 18,
-          "n": 3567,
-          "late_pct": 11.7
+          "n": 3638,
+          "late_pct": 11.5
         },
         {
           "dow": 6,
           "hour": 19,
-          "n": 3749,
-          "late_pct": 9.8
+          "n": 3820,
+          "late_pct": 9.7
         },
         {
           "dow": 6,
           "hour": 20,
-          "n": 3748,
-          "late_pct": 11.1
+          "n": 3822,
+          "late_pct": 10.9
         },
         {
           "dow": 6,
           "hour": 21,
-          "n": 3787,
-          "late_pct": 11.9
+          "n": 3871,
+          "late_pct": 11.6
         },
         {
           "dow": 6,
           "hour": 22,
-          "n": 3705,
-          "late_pct": 12.4
+          "n": 3780,
+          "late_pct": 12.5
         },
         {
           "dow": 6,
           "hour": 23,
-          "n": 2913,
+          "n": 2970,
           "late_pct": 6.8
         },
         {
           "dow": 7,
           "hour": 6,
-          "n": 35,
-          "late_pct": 2.9
+          "n": 36,
+          "late_pct": 2.8
         },
         {
           "dow": 7,
           "hour": 7,
-          "n": 1236,
+          "n": 1261,
           "late_pct": 2.4
         },
         {
           "dow": 7,
           "hour": 8,
-          "n": 3459,
-          "late_pct": 7.0
+          "n": 3524,
+          "late_pct": 6.9
         },
         {
           "dow": 7,
           "hour": 9,
-          "n": 4065,
-          "late_pct": 8.8
+          "n": 4130,
+          "late_pct": 8.6
         },
         {
           "dow": 7,
           "hour": 10,
-          "n": 4152,
-          "late_pct": 7.6
+          "n": 4226,
+          "late_pct": 7.5
         },
         {
           "dow": 7,
           "hour": 11,
-          "n": 4086,
+          "n": 4154,
           "late_pct": 12.0
         },
         {
           "dow": 7,
           "hour": 12,
-          "n": 4046,
+          "n": 4100,
           "late_pct": 9.1
         },
         {
           "dow": 7,
           "hour": 13,
-          "n": 4100,
+          "n": 4177,
           "late_pct": 11.8
         },
         {
           "dow": 7,
           "hour": 14,
-          "n": 4242,
-          "late_pct": 9.2
-        },
-        {
-          "dow": 7,
-          "hour": 15,
-          "n": 4155,
-          "late_pct": 11.0
-        },
-        {
-          "dow": 7,
-          "hour": 16,
-          "n": 4168,
+          "n": 4293,
           "late_pct": 9.1
         },
         {
           "dow": 7,
+          "hour": 15,
+          "n": 4217,
+          "late_pct": 10.9
+        },
+        {
+          "dow": 7,
+          "hour": 16,
+          "n": 4245,
+          "late_pct": 9.0
+        },
+        {
+          "dow": 7,
           "hour": 17,
-          "n": 4210,
-          "late_pct": 5.6
+          "n": 4293,
+          "late_pct": 5.7
         },
         {
           "dow": 7,
           "hour": 18,
-          "n": 4257,
+          "n": 4258,
           "late_pct": 5.0
         },
         {
@@ -3952,8 +3952,14 @@
         {
           "date": "2026-12-26",
           "type": "Saturday",
-          "n": 765,
-          "late_pct": 9.7
+          "n": 1199,
+          "late_pct": 7.5
+        },
+        {
+          "date": "2026-12-27",
+          "type": "Sunday",
+          "n": 703,
+          "late_pct": 4.4
         }
       ]
     }
