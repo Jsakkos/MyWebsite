@@ -240,6 +240,18 @@
     "held_near": null
   },
   {
+    "id": "2026-12-28-system",
+    "date": "2026-12-28",
+    "tier": 2,
+    "summary": "System Disruption \u2014 16 trains delayed",
+    "trains_affected": 16,
+    "max_delay_min": 37.5,
+    "avg_delay_min": 22.0,
+    "on_time_pct": 63.5,
+    "severity_score": 352,
+    "held_near": null
+  },
+  {
     "id": "2025-10-04-system",
     "date": "2025-10-04",
     "tier": 2,
@@ -285,18 +297,6 @@
     "avg_delay_min": 20.4,
     "on_time_pct": 91.8,
     "severity_score": 225,
-    "held_near": null
-  },
-  {
-    "id": "2026-01-10-system",
-    "date": "2026-01-10",
-    "tier": 2,
-    "summary": "System Disruption \u2014 8 trains delayed",
-    "trains_affected": 8,
-    "max_delay_min": 60.9,
-    "avg_delay_min": 26.6,
-    "on_time_pct": 88.0,
-    "severity_score": 213,
     "held_near": null
   }
 ]

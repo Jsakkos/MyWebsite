@@ -1,30 +1,30 @@
 {
   "Weekend": {
-    "total_trips": 127181,
+    "total_trips": 127598,
     "on_time_pct": 90.9,
     "minor_pct": 7.3,
     "major_pct": 1.8,
-    "avg_delay_min": 9.67,
+    "avg_delay_min": 9.64,
     "median_delay_min": 0.78
   },
   "Other": {
-    "total_trips": 225790,
-    "on_time_pct": 94.3,
+    "total_trips": 226279,
+    "on_time_pct": 94.2,
     "minor_pct": 4.9,
-    "major_pct": 0.8,
-    "avg_delay_min": 1.12,
-    "median_delay_min": 0.28
+    "major_pct": 0.9,
+    "avg_delay_min": 1.13,
+    "median_delay_min": 0.3
   },
   "Morning": {
-    "total_trips": 86206,
-    "on_time_pct": 94.5,
-    "minor_pct": 4.9,
+    "total_trips": 86490,
+    "on_time_pct": 94.3,
+    "minor_pct": 5.1,
     "major_pct": 0.6,
-    "avg_delay_min": 1.05,
+    "avg_delay_min": 1.06,
     "median_delay_min": 0.75
   },
   "Evening": {
-    "total_trips": 124390,
+    "total_trips": 124665,
     "on_time_pct": 90.7,
     "minor_pct": 7.6,
     "major_pct": 1.7,
