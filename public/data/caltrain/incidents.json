@@ -247,20 +247,8 @@
     "trains_affected": 16,
     "max_delay_min": 37.5,
     "avg_delay_min": 22.0,
-    "on_time_pct": 63.5,
+    "on_time_pct": 75.0,
     "severity_score": 352,
-    "held_near": null
-  },
-  {
-    "id": "2025-10-04-system",
-    "date": "2025-10-04",
-    "tier": 2,
-    "summary": "System Disruption \u2014 18 trains delayed",
-    "trains_affected": 18,
-    "max_delay_min": 23.0,
-    "avg_delay_min": 17.7,
-    "on_time_pct": 60.8,
-    "severity_score": 318,
     "held_near": null
   },
   {
@@ -272,6 +260,18 @@
     "max_delay_min": 49.8,
     "avg_delay_min": 26.5,
     "on_time_pct": 70.2,
+    "severity_score": 318,
+    "held_near": null
+  },
+  {
+    "id": "2025-10-04-system",
+    "date": "2025-10-04",
+    "tier": 2,
+    "summary": "System Disruption \u2014 18 trains delayed",
+    "trains_affected": 18,
+    "max_delay_min": 23.0,
+    "avg_delay_min": 17.7,
+    "on_time_pct": 60.8,
     "severity_score": 318,
     "held_near": null
   },
